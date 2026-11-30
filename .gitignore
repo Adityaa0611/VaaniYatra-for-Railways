@@ -1,0 +1,13 @@
+venv/
+**/__pycache__/
+*.py[cod]
+
+project/.env*
+!project/.env.example
+project/node_modules/
+project/.next/
+project/out/
+project/build/
+project/tsconfig.tsbuildinfo
+project/next-env.d.ts
+project/.data/
